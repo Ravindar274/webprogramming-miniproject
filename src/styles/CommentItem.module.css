@@ -1,0 +1,23 @@
+.item {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.item strong {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.date {
+  display: block;
+  color: #888;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.item p {
+  margin: 0;
+  color: #333;
+}

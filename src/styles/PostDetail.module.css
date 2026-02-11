@@ -1,0 +1,29 @@
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.article h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.8rem;
+}
+
+.article em {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.article img {
+  width: 300px; 
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  object-fit: cover;
+}
+
+.article p {
+  color: #333;
+  line-height: 1.5;
+  margin: 0;
+}

@@ -1,0 +1,13 @@
+.container {
+  height: 600px; 
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-bottom: 16px;
+  background-color: #fafafa;
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
